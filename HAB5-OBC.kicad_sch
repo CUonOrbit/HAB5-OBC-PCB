@@ -3410,6 +3410,15 @@
 		(uuid "b2211b45-3cec-4a9f-9823-89e0e29f69d9")
 	)
 	(bus_entry
+		(at 243.84 133.35)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c20c18b6-e6c9-45d8-b486-cc97c3df1d67")
+	)
+	(bus_entry
 		(at 191.77 130.81)
 		(size -2.54 -2.54)
 		(stroke
@@ -3775,6 +3784,16 @@
 			(type default)
 		)
 		(uuid "31156b02-dc5b-4e22-8a76-00bb583027c4")
+	)
+	(bus
+		(pts
+			(xy 243.84 92.71) (xy 243.84 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3151adde-0265-4ae1-bc4e-78e3fd768f27")
 	)
 	(wire
 		(pts
@@ -4256,6 +4275,16 @@
 		)
 		(uuid "a34f430c-f8ff-47c9-ad51-074e3dcd600b")
 	)
+	(wire
+		(pts
+			(xy 171.45 130.81) (xy 241.3 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3d34957-7ae1-4193-b86a-8bb9d0ad7344")
+	)
 	(bus
 		(pts
 			(xy 140.97 260.35) (xy 140.97 187.96)
@@ -4305,16 +4334,6 @@
 			(type default)
 		)
 		(uuid "aa21d7d2-e5ba-42e9-b078-82018836bb78")
-	)
-	(bus
-		(pts
-			(xy 243.84 92.71) (xy 243.84 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aacc7d5e-9e02-4f72-bf4e-3ebf563f2358")
 	)
 	(wire
 		(pts
@@ -4765,6 +4784,16 @@
 			(justify right bottom)
 		)
 		(uuid "1e3226c5-1de0-4d97-a131-abb09be4e72d")
+	)
+	(label "LED8"
+		(at 233.68 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "232c2d8c-2498-41e8-ba33-61430754dda0")
 	)
 	(label "SWD.SWCLK"
 		(at 256.54 100.33 180)
@@ -9739,7 +9768,7 @@
 				(justify left top)
 			)
 		)
-		(pin "LED[0..7]" input
+		(pin "LED[0..8]" input
 			(at 116.84 260.35 90)
 			(uuid "acb566c8-564d-4ac1-b136-db33b9033e9f")
 			(effects

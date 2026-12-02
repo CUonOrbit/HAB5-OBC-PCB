@@ -3223,10 +3223,6 @@
 		)
 		(instances
 			(project "HAB5-OBC"
-				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5/44b3490d-0514-4ec1-a40d-1c6a92ad9ad3"
-					(reference "J4")
-					(unit 1)
-				)
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5/9f83635d-9f69-4479-b4a4-73563c33b7ac"
 					(reference "J604")
 					(unit 1)

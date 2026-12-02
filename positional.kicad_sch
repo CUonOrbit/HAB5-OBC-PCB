@@ -1593,6 +1593,12 @@
 		(uuid "aada765a-ef7d-4dac-a031-d37aa61bb08e")
 	)
 	(junction
+		(at 125.73 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd6ed593-aa82-483a-8c4c-0b9212c8cf2e")
+	)
+	(junction
 		(at 123.19 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1696,6 +1702,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 76.2) (xy 137.16 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c63bdd0-5238-4e57-9dca-722beb025b3f")
+	)
+	(wire
+		(pts
 			(xy 63.5 109.22) (xy 63.5 104.14)
 		)
 		(stroke
@@ -1763,6 +1779,16 @@
 			(type default)
 		)
 		(uuid "40c7c39d-2006-439f-a5ea-55920072db18")
+	)
+	(wire
+		(pts
+			(xy 125.73 76.2) (xy 123.19 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46e99d1f-bb7f-489e-84ef-20a67bae1aa3")
 	)
 	(bus
 		(pts
@@ -2013,6 +2039,16 @@
 			(type default)
 		)
 		(uuid "e54e9dbc-8611-4d9e-bd1e-df17eaebcaff")
+	)
+	(wire
+		(pts
+			(xy 127 76.2) (xy 125.73 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5a3e40b-7e95-4e24-85f3-072fb4fe1839")
 	)
 	(bus
 		(pts
@@ -3094,6 +3130,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 125.73 76.2 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7402514c-185f-478d-b0ac-e26cdaaaf6ad")
+		(property "Reference" "#PWR0213"
+			(at 125.73 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 125.476 79.756 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 125.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e489aa1-5960-4334-9844-5a109f0cda88")
+		)
+		(instances
+			(project "HAB5-OBC"
+				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5/7953323f-21d3-4093-b5fe-b40da7763914"
+					(reference "#PWR0213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EasyEDA:MS561101BA03-50")
 		(at 64.77 121.92 90)
 		(unit 1)
@@ -3420,7 +3533,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 133.35 76.2 90)
+		(at 138.43 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3431,7 +3544,7 @@
 		(fields_autoplaced yes)
 		(uuid "91357895-057d-4079-80e5-08ad94775f68")
 		(property "Reference" "#PWR0207"
-			(at 139.7 76.2 0)
+			(at 144.78 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3442,7 +3555,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 76.1999 90)
+			(at 142.24 76.1999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3453,7 +3566,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 76.2 0)
+			(at 138.43 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3464,7 +3577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 76.2 0)
+			(at 138.43 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3475,7 +3588,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 133.35 76.2 0)
+			(at 138.43 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3499,7 +3612,7 @@
 	)
 	(symbol
 		(lib_id "EasyEDA:CL05B104KO5NNNC")
-		(at 128.27 76.2 0)
+		(at 132.08 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3509,7 +3622,7 @@
 		(dnp no)
 		(uuid "c5e90b42-a10c-4314-a0a6-ea400c4f3bf2")
 		(property "Reference" "C201"
-			(at 129.032 70.612 0)
+			(at 132.842 70.612 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3520,7 +3633,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 129.032 73.152 0)
+			(at 132.842 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3531,7 +3644,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA:C0402"
-			(at 128.27 83.82 0)
+			(at 132.08 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3542,7 +3655,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
-			(at 128.27 86.36 0)
+			(at 132.08 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3553,7 +3666,7 @@
 			)
 		)
 		(property "Description" "100nF (104) ±10% 16V"
-			(at 128.27 76.2 0)
+			(at 132.08 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3564,7 +3677,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 128.27 88.9 0)
+			(at 132.08 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3575,7 +3688,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
-			(at 128.27 91.44 0)
+			(at 132.08 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3586,7 +3699,7 @@
 			)
 		)
 		(property "LCSC Part" "C1525"
-			(at 128.27 93.98 0)
+			(at 132.08 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -778,7 +778,7 @@
         "uuid": "8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
       }
     ],
-    "used_designators": "#FLG1-3,Card1,J1-6,J603,LED1-8,C1-26,C112,C204,C304,U1-9,SW1,F1-2,D1,#PWR1-47,#PWR204-213,#PWR426,#PWR428,Q1-2,R1-36,R106,R306,R314-317,X1",
+    "used_designators": "#FLG1-3,Card1,J1-6,J603,LED1-8,C1-26,C112,C204,C304,U1-9,SW1,F1-2,D1,#PWR1-48,#PWR204-213,#PWR426,#PWR428,Q1-2,R1-36,R106,R306,R314-317,X1",
     "variants": []
   },
   "sheets": [

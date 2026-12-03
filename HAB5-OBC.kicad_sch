@@ -5,7 +5,7 @@
 	(uuid "8bfdc6b4-3580-4cad-aef7-df6abccc03e5")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x01_Pin"
+		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x01_Pin"
-				(at 0 -2.54 0)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x01, script generated"
+			(property "Description" "Generic connector, single row, 01x02, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -100,10 +100,21 @@
 					)
 				)
 			)
-			(symbol "Conn_01x01_Pin_1_1"
+			(symbol "Conn_01x02_Pin_1_1"
 				(rectangle
 					(start 0.8636 0.127)
 					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -124,6 +135,18 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
 					(at 5.08 0 180)
 					(length 3.81)
@@ -135,6 +158,24 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -693,7 +734,7 @@
 				)
 			)
 			(property "Description" "4.7uF (475) ±10% 50V"
-				(at 0 0 0)
+				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1335,7 +1376,7 @@
 				)
 			)
 			(property "Description" "1uF (105) ±10% 50V"
-				(at 0 0 0)
+				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3091,7 +3132,7 @@
 		(uuid "74e51102-2f21-4838-a3cf-eaf5e19e2915")
 	)
 	(junction
-		(at 187.96 74.93)
+		(at 189.23 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "779f49b0-e931-4145-9d8f-755c5f0e9fbd")
@@ -3315,6 +3356,15 @@
 		(uuid "60d74811-8442-4d48-9c0e-c5d0468b71a7")
 	)
 	(bus_entry
+		(at 264.16 142.24)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "810dec98-b648-4a54-b149-e00e78e11aab")
+	)
+	(bus_entry
 		(at 243.84 74.93)
 		(size -2.54 -2.54)
 		(stroke
@@ -3358,6 +3408,15 @@
 			(type default)
 		)
 		(uuid "b2211b45-3cec-4a9f-9823-89e0e29f69d9")
+	)
+	(bus_entry
+		(at 243.84 133.35)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c20c18b6-e6c9-45d8-b486-cc97c3df1d67")
 	)
 	(bus_entry
 		(at 191.77 130.81)
@@ -3438,16 +3497,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 130.81) (xy 189.23 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "056d1dc8-16a1-4f01-8829-aa11e8870527")
-	)
-	(wire
-		(pts
 			(xy 171.45 113.03) (xy 222.25 113.03)
 		)
 		(stroke
@@ -3465,6 +3514,16 @@
 			(type default)
 		)
 		(uuid "05f59f09-4bc5-4921-a287-865a9edad38b")
+	)
+	(wire
+		(pts
+			(xy 167.64 156.21) (xy 109.22 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ac76faa-4b9b-4fde-b122-0be7c53d31ad")
 	)
 	(wire
 		(pts
@@ -3648,13 +3707,13 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 74.93) (xy 201.93 74.93)
+			(xy 167.64 139.7) (xy 167.64 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2a4d1b77-b721-444c-bf8b-2f0431b880d2")
+		(uuid "2b15edf8-5bbd-4899-b157-0f04b6843245")
 	)
 	(bus
 		(pts
@@ -3726,6 +3785,16 @@
 		)
 		(uuid "31156b02-dc5b-4e22-8a76-00bb583027c4")
 	)
+	(bus
+		(pts
+			(xy 243.84 92.71) (xy 243.84 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3151adde-0265-4ae1-bc4e-78e3fd768f27")
+	)
 	(wire
 		(pts
 			(xy 95.25 138.43) (xy 104.14 138.43)
@@ -3795,6 +3864,16 @@
 			(type default)
 		)
 		(uuid "41a6e7bf-cd57-4c1c-bf3f-b02076bcd3a9")
+	)
+	(wire
+		(pts
+			(xy 109.22 156.21) (xy 109.22 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4407075a-6e44-4cae-b04d-8ee5aaaecd06")
 	)
 	(wire
 		(pts
@@ -3898,16 +3977,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 92.71) (xy 125.73 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6111f16a-eb67-41be-849d-971d726ef360")
-	)
-	(wire
-		(pts
 			(xy 93.98 148.59) (xy 104.14 148.59)
 		)
 		(stroke
@@ -3988,7 +4057,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 73.66) (xy 187.96 74.93)
+			(xy 189.23 73.66) (xy 189.23 74.93)
 		)
 		(stroke
 			(width 0)
@@ -4206,6 +4275,16 @@
 		)
 		(uuid "a34f430c-f8ff-47c9-ad51-074e3dcd600b")
 	)
+	(wire
+		(pts
+			(xy 171.45 130.81) (xy 241.3 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3d34957-7ae1-4193-b86a-8bb9d0ad7344")
+	)
 	(bus
 		(pts
 			(xy 140.97 260.35) (xy 140.97 187.96)
@@ -4255,16 +4334,6 @@
 			(type default)
 		)
 		(uuid "aa21d7d2-e5ba-42e9-b078-82018836bb78")
-	)
-	(bus
-		(pts
-			(xy 243.84 92.71) (xy 243.84 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aacc7d5e-9e02-4f72-bf4e-3ebf563f2358")
 	)
 	(wire
 		(pts
@@ -4408,6 +4477,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 139.7) (xy 167.64 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c995a251-004d-4123-be2e-4eafd789c518")
+	)
+	(wire
+		(pts
 			(xy -127 -8.89) (xy 152.4 -8.89)
 		)
 		(stroke
@@ -4476,6 +4555,16 @@
 		)
 		(uuid "d9faf2a0-42d8-4975-993c-029a1d1aa199")
 	)
+	(wire
+		(pts
+			(xy 199.39 73.66) (xy 198.12 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dae2a019-b48f-46d4-bdaf-10bdc9d50d13")
+	)
 	(bus
 		(pts
 			(xy 191.77 -81.28) (xy 191.77 95.25)
@@ -4488,7 +4577,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 74.93) (xy 187.96 74.93)
+			(xy 171.45 74.93) (xy 201.93 74.93)
 		)
 		(stroke
 			(width 0)
@@ -4666,6 +4755,16 @@
 		)
 		(uuid "fe3d058a-b493-4f8a-b5a7-2f5ad9624330")
 	)
+	(wire
+		(pts
+			(xy 109.22 138.43) (xy 104.14 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffb6d400-85ee-4516-a66a-2f9208630abf")
+	)
 	(label "I2C2.SCL"
 		(at 176.53 67.31 0)
 		(effects
@@ -4685,6 +4784,16 @@
 			(justify right bottom)
 		)
 		(uuid "1e3226c5-1de0-4d97-a131-abb09be4e72d")
+	)
+	(label "LED8"
+		(at 233.68 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "232c2d8c-2498-41e8-ba33-61430754dda0")
 	)
 	(label "SWD.SWCLK"
 		(at 256.54 100.33 180)
@@ -4775,6 +4884,16 @@
 			(justify right bottom)
 		)
 		(uuid "755cbc24-b389-49c2-b7b4-8b4f7f8f19b5")
+	)
+	(label "SWD.NRST"
+		(at 260.35 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "837e7bcf-4f9c-4a46-8257-5fd9842b75ef")
 	)
 	(label "USART1.TX"
 		(at 215.9 113.03 180)
@@ -4907,6 +5026,88 @@
 		(uuid "febc934e-e574-4b6d-aa61-9c599f929fee")
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 255.27 82.55 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0023907e-cfcb-46bb-862b-f223288f136d")
+		(property "Reference" "J1"
+			(at 256.54 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 256.54 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 255.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 255.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6180fca8-3f2d-404e-98ae-1c316a4080e3")
+		)
+		(pin "2"
+			(uuid "3d740b58-cc5c-4fa1-8558-9b11f3c61849")
+		)
+		(instances
+			(project "HAB5-OBC"
+				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 113.03 130.81 270)
 		(unit 1)
@@ -4918,7 +5119,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05b4307a-4b22-43db-8138-f08837414aa7")
-		(property "Reference" "#PWR117"
+		(property "Reference" "#PWR022"
 			(at 106.68 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4979,7 +5180,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR117")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -4996,7 +5197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a7b8d5a-1012-496c-8969-3407d53f6b99")
-		(property "Reference" "R102"
+		(property "Reference" "R3"
 			(at 185.166 84.836 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5091,7 +5292,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "R102")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -5108,7 +5309,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f3e89be-7233-4cc0-a0f5-62d98c0c7db4")
-		(property "Reference" "C106"
+		(property "Reference" "C4"
 			(at 113.03 70.612 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,7 +5404,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C106")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -5221,7 +5422,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1170e142-371e-47ae-9eee-b10733710d68")
-		(property "Reference" "C110"
+		(property "Reference" "C10"
 			(at 125.73 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5316,7 +5517,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C110")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -5334,7 +5535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15310406-888d-41e3-a4a8-6f6c4dc59e53")
-		(property "Reference" "#PWR118"
+		(property "Reference" "#PWR02"
 			(at 106.68 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5395,7 +5596,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR118")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -5413,7 +5614,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a85f0ac-e55b-499c-ba9a-5ed5dc7c2a86")
-		(property "Reference" "C102"
+		(property "Reference" "C5"
 			(at 44.45 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5508,7 +5709,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C102")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -5526,7 +5727,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21c1d127-6420-4e45-954c-3a1bff959065")
-		(property "Reference" "X101"
+		(property "Reference" "X1"
 			(at 49.53 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5629,7 +5830,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "X101")
+					(reference "X1")
 					(unit 1)
 				)
 			)
@@ -5646,7 +5847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "229b8e48-e25e-4d5e-b038-348253c2598d")
-		(property "Reference" "R101"
+		(property "Reference" "R5"
 			(at 118.11 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5741,7 +5942,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "R101")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -5759,7 +5960,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "257abca6-aaa0-402a-89f8-15137b9d0454")
-		(property "Reference" "#PWR112"
+		(property "Reference" "#PWR09"
 			(at 119.38 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5820,7 +6021,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR112")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5837,7 +6038,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27dcca46-e9ff-4825-9b53-fefa69167a93")
-		(property "Reference" "SW101"
+		(property "Reference" "SW1"
 			(at 88.9 135.382 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5932,7 +6133,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "SW101")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -5950,7 +6151,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2834ce34-6a92-467a-84b4-098a552a5da3")
-		(property "Reference" "C103"
+		(property "Reference" "C11"
 			(at 88.9 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6045,7 +6246,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C103")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -6063,7 +6264,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c4e2578-5390-4448-ae98-73343450cb2d")
-		(property "Reference" "#FLG102"
+		(property "Reference" "#FLG01"
 			(at 121.92 149.225 0)
 			(hide yes)
 			(show_name no)
@@ -6123,83 +6324,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#FLG102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 194.31 130.81 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2cc04f84-2547-4ecc-a3e5-9d6a45c5aaae")
-		(property "Reference" "J101"
-			(at 194.056 135.382 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x01_Pin"
-			(at 194.056 133.096 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 194.31 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 194.31 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "19cb8059-69d1-47aa-b389-4c70d7c6d5f8")
-		)
-		(instances
-			(project "HAB5-OBC"
-				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "J101")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -6216,7 +6341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3722ed80-ac19-4346-a172-1c188618160e")
-		(property "Reference" "C109"
+		(property "Reference" "C7"
 			(at 106.68 111.506 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6313,7 +6438,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C109")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -6331,7 +6456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44d3f7d2-f075-4faf-9632-9c25a06c1f4d")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR010"
 			(at 186.69 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6392,7 +6517,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR0130")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -6409,7 +6534,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "500998ad-ceb8-47ed-b7d1-4b70a71fc5da")
-		(property "Reference" "C111"
+		(property "Reference" "C2"
 			(at 97.282 56.134 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6506,15 +6631,15 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C111")
+					(reference "C2")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 255.27 80.01 180)
+		(lib_id "EasyEDA:0402WGF1002TCE")
+		(at 193.04 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6522,9 +6647,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "53cde903-f10c-4cb5-aed7-2e1c77280655")
-		(property "Reference" "J103"
-			(at 255.27 74.168 0)
+		(uuid "5304da52-e035-4897-a640-7da65e4ad936")
+		(property "Reference" "R1"
+			(at 194.564 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6533,8 +6658,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x01_Pin"
-			(at 255.27 76.962 0)
+		(property "Value" "10k"
+			(at 193.802 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6543,8 +6668,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 255.27 80.01 0)
+		(property "Footprint" "EasyEDA:R0402"
+			(at 193.04 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6554,8 +6679,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 255.27 80.01 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html"
+			(at 193.04 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6565,8 +6690,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 255.27 80.01 0)
+		(property "Description" "10KΩ (1002) ±1%"
+			(at 193.04 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6575,14 +6700,50 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 193.04 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 193.04 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
+			(at 193.04 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "265aeadf-a2df-4280-8f13-ef549c07a450")
 		)
 		(pin "1"
-			(uuid "0c853afd-a982-45a4-93ba-bd50e55ca9e8")
+			(uuid "d9cc9b50-3da7-4e17-968c-1019a74f47f6")
 		)
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "J103")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6600,7 +6761,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53f05807-8178-430d-a371-6d0d446bb2b7")
-		(property "Reference" "#PWR113"
+		(property "Reference" "#PWR011"
 			(at 119.38 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6661,7 +6822,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR113")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -6679,7 +6840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c8655b6-7262-4fb4-951a-b57acbf9e481")
-		(property "Reference" "#PWR124"
+		(property "Reference" "#PWR016"
 			(at 121.92 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6739,7 +6900,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR124")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -6757,7 +6918,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5eba3f19-8d51-4812-bb73-1c463d22fac2")
-		(property "Reference" "#PWR111"
+		(property "Reference" "#PWR08"
 			(at 119.38 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6818,7 +6979,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR111")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -6835,7 +6996,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ec47687-59dd-4d85-8fa1-913b90e1597c")
-		(property "Reference" "#PWR123"
+		(property "Reference" "#PWR015"
 			(at 97.79 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6896,7 +7057,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR123")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -6914,7 +7075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "623e1a82-dd02-4ba9-bf58-1bb03d30abdf")
-		(property "Reference" "#PWR125"
+		(property "Reference" "#PWR024"
 			(at 135.89 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6975,7 +7136,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR125")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6992,7 +7153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "645422d3-847c-4a26-8570-bd672768061d")
-		(property "Reference" "C105"
+		(property "Reference" "C3"
 			(at 109.474 55.626 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7089,7 +7250,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C105")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -7097,7 +7258,7 @@
 	)
 	(symbol
 		(lib_id "EasyEDA:0603WAF4701T5E")
-		(at 193.04 73.66 0)
+		(at 194.31 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7105,10 +7266,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6affc246-4639-46f9-a15b-b72b85bbd0f9")
-		(property "Reference" "R103"
-			(at 193.04 67.31 0)
+		(property "Reference" "R2"
+			(at 194.564 69.088 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7118,7 +7278,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 193.04 69.85 0)
+			(at 194.564 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7128,7 +7288,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA:R0603"
-			(at 193.04 81.28 0)
+			(at 194.31 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7139,7 +7299,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_4-7KR-4701-1_C23162.html"
-			(at 193.04 83.82 0)
+			(at 194.31 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7150,7 +7310,7 @@
 			)
 		)
 		(property "Description" "4.7KΩ (4701) ±1%"
-			(at 193.04 73.66 0)
+			(at 194.31 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7161,7 +7321,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 193.04 86.36 0)
+			(at 194.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7172,7 +7332,7 @@
 			)
 		)
 		(property "MPN" "0603WAF4701T5E"
-			(at 193.04 88.9 0)
+			(at 194.31 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7183,7 +7343,7 @@
 			)
 		)
 		(property "LCSC Part" "C23162"
-			(at 193.04 91.44 0)
+			(at 194.31 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7202,7 +7362,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "R103")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -7220,7 +7380,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d6b3984-692d-470e-913c-905f4bfa009f")
-		(property "Reference" "#PWR109"
+		(property "Reference" "#PWR023"
 			(at 74.93 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7281,7 +7441,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR109")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -7299,7 +7459,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f2180d0-bbe6-447e-bc2c-47d69b6f5714")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR07"
 			(at 194.31 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -7360,7 +7520,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR0128")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -7378,7 +7538,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88ed7692-1778-416a-b328-187e9dcabcd6")
-		(property "Reference" "#PWR114"
+		(property "Reference" "#PWR019"
 			(at 119.38 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7439,7 +7599,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR114")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -7456,7 +7616,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8930525d-5740-4d4c-8d43-5b6c1948fb8a")
-		(property "Reference" "#PWR105"
+		(property "Reference" "#PWR013"
 			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7517,7 +7677,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR105")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7534,7 +7694,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ad803dd-5906-49ff-aa2d-beb67eb1f839")
-		(property "Reference" "C108"
+		(property "Reference" "C8"
 			(at 84.836 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7631,7 +7791,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C108")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -7648,7 +7808,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8dd07eba-a888-4b86-a79a-328a3ca83788")
-		(property "Reference" "C107"
+		(property "Reference" "C9"
 			(at 85.852 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7745,7 +7905,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C107")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -7763,7 +7923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90ea236c-ab6e-44a1-80b0-639e25ce3dc0")
-		(property "Reference" "U101"
+		(property "Reference" "U1"
 			(at 147.955 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7999,159 +8159,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "U101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 110.49 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "979f5abc-f464-4b51-a032-f2f66c778980")
-		(property "Reference" "J102"
-			(at 110.744 88.138 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x01_Pin"
-			(at 110.744 90.424 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 110.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 110.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fad5be6b-2e50-46b7-b6ed-6e3309224669")
-		)
-		(instances
-			(project "HAB5-OBC"
-				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "J102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 255.27 82.55 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "98510db7-6954-45ed-a734-97d82a526e08")
-		(property "Reference" "J104"
-			(at 255.016 87.122 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x01_Pin"
-			(at 255.016 84.836 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 255.27 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 255.27 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3093f3cd-92d1-44ae-8c6b-215ebeadaab5")
-		)
-		(instances
-			(project "HAB5-OBC"
-				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "J104")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8169,7 +8177,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b101f149-1284-4e14-a007-cc0afa79f6d8")
-		(property "Reference" "#PWR121"
+		(property "Reference" "#PWR018"
 			(at 99.06 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8230,7 +8238,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR121")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -8248,7 +8256,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8e8ee88-e76a-4431-96b9-15e94500c19c")
-		(property "Reference" "#PWR110"
+		(property "Reference" "#PWR025"
 			(at 77.47 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8309,7 +8317,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR110")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -8326,7 +8334,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb52c1cb-2104-476c-bce2-206590492366")
-		(property "Reference" "#PWR107"
+		(property "Reference" "#PWR014"
 			(at 33.02 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8386,7 +8394,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR107")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -8404,7 +8412,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be12281e-3d2b-42cd-8742-d048bb991104")
-		(property "Reference" "#PWR119"
+		(property "Reference" "#PWR01"
 			(at 118.11 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8465,7 +8473,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR119")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -8482,7 +8490,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2ed2d12-e580-4cba-941d-df147771cb7d")
-		(property "Reference" "#PWR127"
+		(property "Reference" "#PWR020"
 			(at 77.47 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8543,14 +8551,14 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR127")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA:0603WAF4701T5E")
+		(lib_id "EasyEDA:0402WGF1002TCE")
 		(at 195.58 83.82 0)
 		(unit 1)
 		(body_style 1)
@@ -8559,10 +8567,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cdfbc131-7bb5-4f82-8e7a-387f329f5641")
-		(property "Reference" "R105"
-			(at 195.58 77.47 0)
+		(uuid "ca6f3409-f079-42a5-b7d2-b53c7a01537a")
+		(property "Reference" "R4"
+			(at 195.58 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8572,7 +8579,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 195.58 80.01 0)
+			(at 195.58 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8581,7 +8588,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:R0603"
+		(property "Footprint" "EasyEDA:R0402"
 			(at 195.58 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8592,7 +8599,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_4-7KR-4701-1_C23162.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html"
 			(at 195.58 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8603,7 +8610,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7KΩ (4701) ±1%"
+		(property "Description" "10KΩ (1002) ±1%"
 			(at 195.58 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8625,7 +8632,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF4701T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 195.58 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8636,7 +8643,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C23162"
+		(property "LCSC Part" "C25744"
 			(at 195.58 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8647,16 +8654,16 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "31507dff-bb4e-4b52-99c8-1a79ccefd196")
-		)
 		(pin "2"
-			(uuid "7ec1747e-6bb0-44d5-a02c-36515e7abe47")
+			(uuid "a854c1e8-e7ea-4f92-8a61-13f8d88bade5")
+		)
+		(pin "1"
+			(uuid "d12bbaa6-7b0f-48a4-b46e-103a60baa6e0")
 		)
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "R105")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -8674,7 +8681,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d00d99cb-fefc-4a19-9ef7-3335340089b6")
-		(property "Reference" "#PWR116"
+		(property "Reference" "#PWR021"
 			(at 119.38 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8735,7 +8742,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR116")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -8753,7 +8760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1da86c3-6714-4404-baa1-a4557adb67ed")
-		(property "Reference" "#PWR120"
+		(property "Reference" "#PWR06"
 			(at 101.6 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8814,120 +8821,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EasyEDA:0603WAF4701T5E")
-		(at 193.04 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d3dc3752-eac7-46d2-bfcb-3aabec53538e")
-		(property "Reference" "R104"
-			(at 193.04 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 193.04 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "EasyEDA:R0603"
-			(at 193.04 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_4-7KR-4701-1_C23162.html"
-			(at 193.04 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4.7KΩ (4701) ±1%"
-			(at 193.04 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 193.04 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF4701T5E"
-			(at 193.04 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C23162"
-			(at 193.04 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9b039d8-e69a-4100-95d9-b8883c2109e7")
-		)
-		(pin "2"
-			(uuid "071d4658-791a-4e5b-b4de-215e13294647")
-		)
-		(instances
-			(project "HAB5-OBC"
-				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "R104")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -8944,7 +8838,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7b30a1c-2d1d-47d4-8675-733f1bcea831")
-		(property "Reference" "#PWR122"
+		(property "Reference" "#PWR017"
 			(at 76.2 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -9005,7 +8899,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR122")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -9023,7 +8917,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8533ee9-adfb-4886-badf-f54a91f5ce0c")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR012"
 			(at 196.85 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9084,7 +8978,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR0131")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9101,7 +8995,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e04a0bf1-ffc5-4c02-95eb-fca12553b6d5")
-		(property "Reference" "C101"
+		(property "Reference" "C6"
 			(at 44.704 111.252 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9196,7 +9090,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C101")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -9214,7 +9108,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1b0adf0-faf1-48a3-ac55-5283b9496af3")
-		(property "Reference" "#PWR126"
+		(property "Reference" "#PWR03"
 			(at 95.25 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9275,7 +9169,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR126")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -9293,7 +9187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e511d1b5-a2ff-4630-8b70-826a0a4f6762")
-		(property "Reference" "#PWR115"
+		(property "Reference" "#PWR04"
 			(at 85.09 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9353,7 +9247,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR115")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -9370,7 +9264,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee06ab57-daf2-4033-a786-ba36e8b993ff")
-		(property "Reference" "C104"
+		(property "Reference" "C1"
 			(at 120.396 51.054 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9467,7 +9361,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "C104")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -9485,7 +9379,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f94b3b44-6860-411a-90f2-83a96c6f4002")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR05"
 			(at 194.31 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9546,7 +9440,7 @@
 		(instances
 			(project "HAB5-OBC"
 				(path "/8bfdc6b4-3580-4cad-aef7-df6abccc03e5"
-					(reference "#PWR0129")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -9874,7 +9768,7 @@
 				(justify left top)
 			)
 		)
-		(pin "LED[0..7]" input
+		(pin "LED[0..8]" input
 			(at 116.84 260.35 90)
 			(uuid "acb566c8-564d-4ac1-b136-db33b9033e9f")
 			(effects
@@ -9884,7 +9778,7 @@
 				(justify right)
 			)
 		)
-		(pin "SWD{SWDIO SWCLK}" bidirectional
+		(pin "SWD{SWDIO SWCLK NRST}" bidirectional
 			(at 140.97 260.35 90)
 			(uuid "62de0116-cdeb-4f3b-ab94-194d986c8240")
 			(effects

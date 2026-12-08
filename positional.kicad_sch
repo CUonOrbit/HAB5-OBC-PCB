@@ -1625,8 +1625,8 @@
 		(uuid "0fc44fd1-04e4-4842-8574-c5fee2c34a0d")
 	)
 	(no_connect
-		(at 71.12 53.34)
-		(uuid "65a113e0-dd79-45d4-936e-414c3fc910b0")
+		(at 73.66 53.34)
+		(uuid "5f2000ae-3003-41bc-9e79-186f7245980a")
 	)
 	(no_connect
 		(at 83.82 53.34)
@@ -2403,7 +2403,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 73.66 53.34 0)
+		(at 71.12 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2413,7 +2413,7 @@
 		(dnp no)
 		(uuid "068373b0-aa24-442d-a6ae-86905b59111d")
 		(property "Reference" "#PWR0206"
-			(at 73.66 57.15 0)
+			(at 71.12 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2424,7 +2424,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 73.152 49.784 0)
+			(at 70.612 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2434,7 +2434,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 53.34 0)
+			(at 71.12 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2445,7 +2445,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 53.34 0)
+			(at 71.12 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2456,7 +2456,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 73.66 53.34 0)
+			(at 71.12 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

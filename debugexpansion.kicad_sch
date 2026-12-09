@@ -1565,6 +1565,15 @@
 		(uuid "0b810a3a-64ba-4cd3-9362-a0cfdd65f425")
 	)
 	(bus_entry
+		(at 17.78 97.79)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b810a3a-64ba-4cd3-9362-a0cfdd65f425")
+	)
+	(bus_entry
 		(at 35.56 97.79)
 		(size 2.54 2.54)
 		(stroke
@@ -4144,6 +4153,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "2"
+			(uuid "69aa01ab-2d0e-4c7f-895a-d1cdcb4626d9")
 		)
 		(pin "1"
 			(uuid "f9b6fe1b-b31a-4d71-bced-997a6416113e")
